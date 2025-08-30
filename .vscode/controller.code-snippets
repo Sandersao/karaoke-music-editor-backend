@@ -1,0 +1,56 @@
+{
+    "Controller": {
+        "prefix": "con",
+        "body": [
+            "import { Controller, Get } from '@nestjs/common';",
+            "import { ${2:mainName}Business } from '../business/app.business';",
+            "",
+            "@Controller(${1:route})",
+            "export class ${2:mainName}Controller {",
+            "constructor(private readonly business: ${2:mainName}Business) {}",
+            "  ${3:content}",
+            "}"
+        ],
+        "description": "Creates a controller method with quck change of the route and main name"
+    },
+    "Controller get method": {
+        "prefix": "con-get",
+        "body": [
+            "@Get(${1:route})",
+            "${2:mathodName}(): Promise<${3:returnType}[]> {",
+            "  return this.appService.${2:mathodName}();",
+            "}"
+        ],
+        "description": "Creates a new controller get method with quick change of subroute, method name and return type"
+    },
+    "Controller post method": {
+        "prefix": "con-post",
+        "body": [
+            "@Post(${1:route})",
+            "${2:mathodName}(): Promise<${3:returnType}[]> {",
+            "  return this.appService.${2:mathodName}();",
+            "}"
+        ],
+        "description": "Creates a new controller ´pst method with quick change of subroute, method name and return type"
+    },
+    "Controller put method": {
+        "prefix": "con-put",
+        "body": [
+            "@Put(${1:route})",
+            "${2:mathodName}(): Promise<${3:returnType}[]> {",
+            "  return this.appService.${2:mathodName}();",
+            "}"
+        ],
+        "description": "Creates a new controller put method with quick change of subroute, method name and return type"
+    },
+    "Controller delete method": {
+        "prefix": "con-delete",
+        "body": [
+            "@Delete(${1:route})",
+            "${2:mathodName}(): Promise<${3:returnType}[]> {",
+            "  return this.appService.${2:mathodName}();",
+            "}"
+        ],
+        "description": "Creates a new controller delete method with quick change of subroute, method name and return type"
+    }
+}
